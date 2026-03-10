@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "317364002861",
+    "project_id": "inventagb-79eeb",
+    "storage_bucket": "inventagb-79eeb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:317364002861:android:814fd27fe3ebd7af80d8a4",
+        "android_client_info": {
+          "package_name": "com.invent"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "317364002861-i70e3tuvki0hjajc9l4i06cr22c27eph.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBlrhxqzib1jJvb5vWz01XmQiE2Bt0f6ac"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "317364002861-i70e3tuvki0hjajc9l4i06cr22c27eph.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
